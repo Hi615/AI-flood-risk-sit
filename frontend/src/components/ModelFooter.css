@@ -1,0 +1,92 @@
+.model-footer {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 12px 24px;
+  border-top: 1px solid var(--line-soft);
+  background: var(--ink-2);
+  flex-wrap: wrap;
+}
+
+.model-footer__label {
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  letter-spacing: 0.1em;
+  color: var(--text-faint);
+  margin-bottom: 4px;
+}
+
+.model-footer__value {
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.model-footer__meta {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text-dim);
+  margin-top: 3px;
+}
+
+.model-footer__meta .dot {
+  margin: 0 6px;
+  color: var(--text-faint);
+}
+
+.model-footer__divider {
+  width: 1px;
+  align-self: stretch;
+  background: var(--line-soft);
+  flex-shrink: 0;
+}
+
+.model-footer__importances {
+  flex: 1;
+  min-width: 280px;
+}
+
+.importance-bars {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.importance-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 150px;
+}
+
+.importance-bar__label {
+  font-size: 11px;
+  color: var(--text-dim);
+  width: 92px;
+  flex-shrink: 0;
+}
+
+.importance-bar__track {
+  width: 60px;
+  height: 4px;
+  border-radius: 2px;
+  background: var(--panel);
+  overflow: hidden;
+}
+
+.importance-bar__fill {
+  height: 100%;
+  background: var(--accent);
+  border-radius: 2px;
+}
+
+.importance-bar__val {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  color: var(--text-faint);
+  width: 28px;
+}
+
+@media (max-width: 900px) {
+  .model-footer { display: none; }
+}
